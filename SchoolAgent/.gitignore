@@ -1,0 +1,4 @@
+.streamlit/secrets.toml
+school_management.db
+__pycache__/
+school_agent_env/
